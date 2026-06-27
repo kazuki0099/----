@@ -1,0 +1,53 @@
+# === 秘密情報（最重要：絶対にコミットしない） ===
+.env
+**/.env
+*.local
+# テンプレートは共有する（.env.example は上記に一致しないが念のため明示的に許可）
+!.env.example
+!**/.env.example
+
+# === Node ===
+node_modules/
+**/node_modules/
+dist/
+dist-ssr/
+
+# === Python ===
+__pycache__/
+**/__pycache__/
+*.py[cod]
+.venv/
+**/.venv/
+*.egg-info/
+
+# === ログ ===
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# === OS / エディタ ===
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/*
+!.vscode/extensions.json
+*.swp
+
+# === ツール/エージェントのローカル成果物（共有しない） ===
+.claude/settings.local.json
+.playwright-mcp/
+
+# === 一時ファイル ===
+__test_*
+__*.mjs
+__*.py
+__samples/
+
+# === poc/ 実験用コード・ローカルビルド成果物 ===
+poc/onnx-export/.venv/
+poc/onnx-export/model.onnx
+poc/web/node_modules/
+poc/web/dist/
+poc/web/public/ort/

@@ -1,0 +1,33 @@
+{
+  "A_no_rectification": {
+    "label": "A: no rectification (naive resize)",
+    "skeleton_px": 37,
+    "candidate_count": 2,
+    "lengths": [
+      12,
+      10
+    ],
+    "classified": [
+      10,
+      10,
+      12
+    ],
+    "duplicate": false
+  },
+  "B_with_rectification": {
+    "label": "B: WITH rectification (real pipeline)",
+    "skeleton_px": 103,
+    "candidate_count": 3,
+    "lengths": [
+      47,
+      43,
+      26
+    ],
+    "classified": [
+      26,
+      47,
+      43
+    ],
+    "duplicate": false
+  }
+}
